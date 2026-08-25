@@ -10,15 +10,15 @@ const CATEGORIES = [
 
 export default function CategoryIcons() {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-10">
+    <section className="mx-auto max-w-[1400px] px-6 py-10">
       <h2 className="font-display mb-5 text-lg font-bold text-[var(--gf-text)]">Kategori Genre Musik</h2>
       <div className="flex flex-wrap justify-center gap-4 pb-1">
         {CATEGORIES.map((cat) => (
           <button
             key={cat.name}
-            className="flex flex-col items-center gap-2 rounded-2xl border border-[var(--gf-border)] bg-[var(--gf-card)] px-5 py-4 transition-transform hover:-translate-y-1"
+            className="flex flex-col items-center gap-3 rounded-2xl border border-[var(--gf-border)] bg-[var(--gf-card)] px-6 py-5 transition-transform hover:-translate-y-1"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-full" style={{ background: "rgba(47,168,192,0.12)" }}>
+            <span className="flex h-12 w-12 items-center justify-center rounded-full" style={{ background: "rgba(47,168,192,0.12)" }}>
               <CategoryGlyph name={cat.icon} />
             </span>
             <span className="text-xs font-medium text-[var(--gf-card-muted)]">{cat.name}</span>

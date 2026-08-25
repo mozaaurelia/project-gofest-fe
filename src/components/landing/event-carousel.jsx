@@ -47,10 +47,10 @@ export default function EventCarousel() {
   }
 
   return (
-    <section className="mx-auto max-w-6xl px-6 py-6">
+    <section className="mx-auto max-w-[1400px] px-6 py-8">
       <div className="mb-5 flex items-center justify-between">
         <div>
-          <h2 className="font-display text-lg font-bold text-[var(--gf-text)]">Rekomendasi Event Untuk Anda</h2>
+          <h2 className="font-display text-xl font-bold text-[var(--gf-text)] md:text-2xl">Rekomendasi Event Untuk Anda</h2>
           <p className="mt-1 text-xs text-[var(--gf-text-muted)]">Event-event pilihan yang mungkin sesuai minat kamu</p>
         </div>
         <div className="hidden gap-2 sm:flex">
@@ -65,7 +65,7 @@ export default function EventCarousel() {
 
       <div ref={trackRef} className="flex gap-4 overflow-x-auto gf-scroll-hide">
         {[...EVENTS, ...EVENTS].map((event, i) => (
-          <EventCard key={`${event.name}-${i}`} event={event} className="w-80" />
+          <EventCard key={`${event.name}-${i}`} event={event} className="w-96" />
         ))}
       </div>
     </section>

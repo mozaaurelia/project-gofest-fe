@@ -12,10 +12,10 @@ const EVENTS = [
 
 export default function EventGrid({ title = "Event Menarik Lainnya", subtitle }) {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-10">
+    <section className="mx-auto max-w-[1400px] px-6 py-10">
       <div className="mb-6 flex items-center justify-between">
         <div>
-          <h2 className="font-display text-lg font-bold text-[var(--gf-text)]">{title}</h2>
+          <h2 className="font-display text-xl font-bold text-[var(--gf-text)] md:text-2xl">{title}</h2>
           {subtitle && <p className="mt-1 text-xs text-[var(--gf-text-muted)]">{subtitle}</p>}
         </div>
         <a href="#" className="hidden items-center gap-1.5 rounded-full border border-[var(--gf-border)] px-4 py-2 text-xs font-semibold text-[var(--gf-text)] transition-colors hover:border-[var(--gf-teal)] sm:flex">

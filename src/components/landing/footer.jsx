@@ -5,7 +5,7 @@ import TicketIcon from "./ticket-icon";
 export default function Footer() {
   return (
     <footer className="border-t border-[var(--gf-border)] bg-[var(--gf-surface)]">
-      <div className="mx-auto max-w-6xl px-6 py-12">
+      <div className="mx-auto max-w-[1400px] px-6 py-16">
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between">
           <div className="max-w-xs">
             <div className="flex items-center gap-2">

@@ -4,6 +4,8 @@
   --gf-bg: #1b222d;
   --gf-surface: #242c3a;
   --gf-border: #333d4d;
+  --gf-nav-solid: rgba(27,34,45,0.85);
+  --gf-nav-transparent: rgba(27,34,45,0.4);
 
   --gf-card: #ffffff;
   --gf-card-text: #10151d;
@@ -16,6 +18,16 @@
 
   --gf-text: #ffffff;
   --gf-text-muted: #a7b0bd;
+}
+
+html.light {
+  --gf-bg: #f7f9fb;
+  --gf-surface: #ffffff;
+  --gf-border: #e3e7ec;
+  --gf-nav-solid: rgba(247,249,251,0.85);
+  --gf-nav-transparent: rgba(247,249,251,0.4);
+  --gf-text: #1b222d;
+  --gf-text-muted: #6b7684;
 }
 
 html, body { background-color: var(--gf-bg); color: var(--gf-text); }

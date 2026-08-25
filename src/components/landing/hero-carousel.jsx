@@ -48,7 +48,7 @@ export default function HeroCarousel() {
 
   return (
     <section className="px-6 pb-8 pt-24 md:pt-28">
-      <div className="relative mx-auto h-56 max-w-6xl md:h-72">
+      <div className="relative mx-auto h-64 max-w-[1400px] md:h-96">
         {SLIDES.map((slide, i) => {
           const state = getSlideStyle(getSlideState(i, index));
           const isActive = getSlideState(i, index) === "active";
@@ -66,7 +66,7 @@ export default function HeroCarousel() {
               }}
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
             >
-              <div className="relative h-56 md:h-72">
+              <div className="relative h-64 md:h-96">
                 {/* Background image — crisp, no blur, no distortion */}
                 <img
                   src={slide.image}
@@ -98,12 +98,12 @@ export default function HeroCarousel() {
 
                 {/* Text content — only on active slide */}
                 {isActive && (
-                  <div className="absolute bottom-0 left-0 z-10 w-full p-6 md:p-8">
-                    <p className="font-display max-w-lg text-xl font-extrabold leading-tight text-white md:text-3xl">
+                  <div className="absolute bottom-0 left-0 z-10 w-full px-10 py-8 md:px-16 md:py-10">
+                    <p className="font-display max-w-2xl text-3xl font-extrabold leading-tight text-white md:text-5xl">
                       {slide.title}{" "}
                       <span className="gf-gradient-text">{slide.highlight}</span>
                     </p>
-                    <p className="mt-2 max-w-md text-xs text-white/70 md:text-sm">
+                    <p className="mt-3 max-w-lg text-sm text-white/70 md:text-base">
                       {slide.sub}
                     </p>
                   </div>
