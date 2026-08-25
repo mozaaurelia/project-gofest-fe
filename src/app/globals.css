@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gf-bg: #1b222d;
+  --gf-surface: #242c3a;
+  --gf-border: #333d4d;
+
+  --gf-card: #ffffff;
+  --gf-card-text: #10151d;
+  --gf-card-muted: #5f6b7a;
+
+  --gf-teal: #2fa8c0;
+  --gf-lime: #8fd14f;
+  --gf-green: #7bc943;
+  --gf-gradient: linear-gradient(120deg, var(--gf-teal) 0%, var(--gf-lime) 100%);
+
+  --gf-text: #ffffff;
+  --gf-text-muted: #a7b0bd;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+html, body { background-color: var(--gf-bg); color: var(--gf-text); }
+body { font-family: var(--font-inter), system-ui, sans-serif; }
+.font-display { font-family: var(--font-bricolage), system-ui, sans-serif; }
+.gf-gradient-text { background: var(--gf-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+.gf-perforation { position: relative; border-top: 2px dashed var(--gf-border); }
+.gf-notch { position: absolute; top: -8px; width: 16px; height: 16px; border-radius: 9999px; background: var(--gf-bg); }
+.gf-notch-left { left: -8px; }
+.gf-notch-right { right: -8px; }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+.gf-scroll-hide { scrollbar-width: none; -ms-overflow-style: none; }
+.gf-scroll-hide::-webkit-scrollbar { display: none; }
