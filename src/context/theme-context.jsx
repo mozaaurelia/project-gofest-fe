@@ -5,14 +5,11 @@ import { createContext, useContext, useState, useEffect } from "react";
 const ThemeContext = createContext({ theme: "dark", toggleTheme: () => {} });
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState("dark");
-
-  useEffect(() => {
+  const [theme, setTheme] = useState(() => {
+    if (typeof window === "undefined") return "dark";
     const stored = localStorage.getItem("gf-theme");
-    if (stored === "light" || stored === "dark") {
-      setTheme(stored);
-    }
-  }, []);
+    return stored === "light" || stored === "dark" ? stored : "dark";
+  });
 
   useEffect(() => {
     if (theme === "light") {

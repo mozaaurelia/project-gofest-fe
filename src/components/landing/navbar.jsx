@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import TicketIcon from "./ticket-icon";
 import { useTheme } from "../../context/theme-context";
@@ -11,7 +12,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(window.scrollY > 12);
+      setScrolled(window.scrollY > 40);
     };
 
     onScroll();
@@ -33,10 +34,14 @@ export default function Navbar() {
         duration: 0.5,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className="fixed inset-x-0 top-0 z-50"
+      className="fixed inset-x-0 top-0 z-50 flex justify-center"
     >
       <motion.div
         animate={{
+          width: scrolled ? "88%" : "100%",
+          maxWidth: scrolled ? "1200px" : "1400px",
+          borderRadius: scrolled ? "9999px" : "0px",
+          marginTop: scrolled ? "12px" : "0px",
           backgroundColor: scrolled
             ? "var(--gf-nav-solid)"
             : "var(--gf-nav-transparent)",
@@ -46,15 +51,19 @@ export default function Navbar() {
           boxShadow: scrolled
             ? "0 8px 24px rgba(0,0,0,0.25)"
             : "0 0 0 rgba(0,0,0,0)",
+          backdropFilter: scrolled
+            ? "blur(20px) saturate(1.6)"
+            : "blur(8px) saturate(1)",
         }}
         transition={{
-          duration: 0.3,
+          duration: 0.35,
+          ease: [0.22, 1, 0.36, 1],
         }}
-        className="border-b backdrop-blur-md"
+        className="border"
       >
         <div className="mx-auto flex max-w-[1400px] items-center gap-6 px-6 py-4">
           {/* Logo */}
-          <a
+          <Link
             href="/"
             className="flex flex-none items-center gap-2"
           >
@@ -63,7 +72,7 @@ export default function Navbar() {
             <span className="font-display text-xl font-bold text-[var(--gf-text)]">
               Go fest!
             </span>
-          </a>
+          </Link>
 
           {/* Kategori */}
           <button className="hidden items-center gap-1.5 text-sm text-[var(--gf-text-muted)] transition-colors hover:text-[var(--gf-text)] lg:flex">
@@ -114,7 +123,7 @@ export default function Navbar() {
           <div className="ml-auto flex flex-none items-center gap-3">
             {/* Panduan Creator */}
             <a
-              href="#"
+              href="/auth/login"
               className="hidden items-center gap-1.5 text-sm text-[var(--gf-text-muted)] transition-colors hover:text-[var(--gf-text)] sm:flex"
             >
               <svg
@@ -174,7 +183,7 @@ export default function Navbar() {
 
             {/* CTA */}
             <a
-              href="#"
+              href="/auth/login"
               className="rounded-full px-4 py-2 text-sm font-semibold text-[var(--gf-card-text)] transition-transform hover:scale-[1.03]"
               style={{
                 background: "var(--gf-gradient)",

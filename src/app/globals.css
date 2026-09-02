@@ -28,11 +28,14 @@ html.light {
   --gf-nav-transparent: rgba(247,249,251,0.4);
   --gf-text: #1b222d;
   --gf-text-muted: #6b7684;
+  --gf-card: #1b222d;
+  --gf-card-text: #ffffff;
+  --gf-card-muted: #9ca3b0;
 }
 
 html, body { background-color: var(--gf-bg); color: var(--gf-text); }
 body { font-family: var(--font-inter), system-ui, sans-serif; }
-.font-display { font-family: var(--font-bricolage), system-ui, sans-serif; }
+.font-display { font-family: var(--font-display), system-ui, sans-serif; }
 .gf-gradient-text { background: var(--gf-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 .gf-perforation { position: relative; border-top: 2px dashed var(--gf-border); }

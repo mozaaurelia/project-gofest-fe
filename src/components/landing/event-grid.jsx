@@ -18,7 +18,7 @@ export default function EventGrid({ title = "Event Menarik Lainnya", subtitle })
           <h2 className="font-display text-xl font-bold text-[var(--gf-text)] md:text-2xl">{title}</h2>
           {subtitle && <p className="mt-1 text-xs text-[var(--gf-text-muted)]">{subtitle}</p>}
         </div>
-        <a href="#" className="hidden items-center gap-1.5 rounded-full border border-[var(--gf-border)] px-4 py-2 text-xs font-semibold text-[var(--gf-text)] transition-colors hover:border-[var(--gf-teal)] sm:flex">
+        <a href="/auth/login" className="hidden items-center gap-1.5 rounded-full border border-[var(--gf-border)] px-4 py-2 text-xs font-semibold text-[var(--gf-text)] transition-colors hover:border-[var(--gf-teal)] sm:flex">
           Lihat Semua Event
           <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </a>

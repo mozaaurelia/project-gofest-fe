@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 const CATEGORIES = [
   { name: "Pop", icon: "pop" },
   { name: "Rock", icon: "rock" },
@@ -12,17 +14,18 @@ export default function CategoryIcons() {
   return (
     <section className="mx-auto max-w-[1400px] px-6 py-10">
       <h2 className="font-display mb-5 text-lg font-bold text-[var(--gf-text)]">Kategori Genre Musik</h2>
-      <div className="flex flex-wrap justify-center gap-4 pb-1">
+      <div className="grid grid-cols-5 gap-4">
         {CATEGORIES.map((cat) => (
-          <button
+          <Link
             key={cat.name}
-            className="flex flex-col items-center gap-3 rounded-2xl border border-[var(--gf-border)] bg-[var(--gf-card)] px-6 py-5 transition-transform hover:-translate-y-1"
+            href="/auth/login"
+            className="flex flex-col items-center gap-3 rounded-2xl border border-[var(--gf-border)] bg-[var(--gf-card)] py-5 transition-transform hover:-translate-y-1"
           >
             <span className="flex h-12 w-12 items-center justify-center rounded-full" style={{ background: "rgba(47,168,192,0.12)" }}>
               <CategoryGlyph name={cat.icon} />
             </span>
             <span className="text-xs font-medium text-[var(--gf-card-muted)]">{cat.name}</span>
-          </button>
+          </Link>
         ))}
       </div>
     </section>

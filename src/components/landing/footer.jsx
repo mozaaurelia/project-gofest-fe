@@ -27,8 +27,8 @@ export default function Footer() {
         <div className="mt-10 flex flex-col gap-3 border-t border-[var(--gf-border)] pt-6 text-xs text-[var(--gf-text-muted)] sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Go fest! Semua hak dilindungi.</p>
           <div className="flex gap-4">
-            <a href="#" className="hover:text-[var(--gf-text)]">Privasi</a>
-            <a href="#" className="hover:text-[var(--gf-text)]">Syarat & Ketentuan</a>
+            <a href="/auth/login" className="hover:text-[var(--gf-text)]">Privasi</a>
+            <a href="/auth/login" className="hover:text-[var(--gf-text)]">Syarat & Ketentuan</a>
           </div>
         </div>
       </div>
@@ -43,7 +43,7 @@ function FooterCol({ title, items }) {
       <ul className="mt-3 space-y-2">
         {items.map((item) => (
           <li key={item}>
-            <a href="#" className="text-sm text-[var(--gf-text-muted)] transition-colors hover:text-[var(--gf-text)]">{item}</a>
+            <a href="/auth/login" className="text-sm text-[var(--gf-text-muted)] transition-colors hover:text-[var(--gf-text)]">{item}</a>
           </li>
         ))}
       </ul>
